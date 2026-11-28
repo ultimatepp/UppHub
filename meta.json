@@ -1,10 +1,6 @@
 {
   "nests": [
     {
-      "name": "AccordionCtrl",
-      "stars": 1
-    },
-    {
       "name": "Animation",
       "stars": 0
     },
@@ -14,7 +10,7 @@
     },
     {
       "name": "BEMRosetta",
-      "stars": 123
+      "stars": 124
     },
     {
       "name": "BatchManager",
@@ -106,11 +102,11 @@
     },
     {
       "name": "TerminalCtrl",
-      "stars": 27
+      "stars": 28
     },
     {
       "name": "Bobcat",
-      "stars": 184
+      "stars": 188
     },
     {
       "name": "SurfaceCtrl",

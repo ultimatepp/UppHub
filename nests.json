@@ -1,17 +1,6 @@
 {
   "nests": [
     {
-      "name": "AccordionCtrl",
-      "packages": [
-        "AccordionCtrl"
-      ],
-      "description": "A chameleon-styled, keyboard-friendly accordion container for U++",
-      "repository": "https://github.com/Trilec/upp_accordionctrl.git",
-      "status": "experimental",
-      "category": "widget",
-      "readme": "https://raw.githubusercontent.com/Trilec/upp_accordionctrl/main/README.md"
-    },
-    {
       "name": "Animation",
       "packages": [
         "Animation"

@@ -705,6 +705,18 @@
       "readme": "https://raw.githubusercontent.com/ismail-yilmaz/sculptor-tools/main/README.md"
     },
     {
+      "name": "QrCodeTools",
+      "packages": [
+        "QrCode",
+        "QrDraw"
+      ],
+      "description": "A modular, ISO/IEC 18004 compliant QR Code encoder and rendering library for U++",
+      "repository": "https://github.com/ismail-yilmaz/QrCodetools.git",
+      "status": "stable",
+      "category": "graphics",
+      "readme": "https://raw.githubusercontent.com/ismail-yilmaz/QrCodeTools/master/README.md"
+    },
+    {
       "name": "YAML",
       "packages": [
     	"plugin/yaml"

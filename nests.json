@@ -711,10 +711,22 @@
         "QrDraw"
       ],
       "description": "A modular, ISO/IEC 18004 compliant QR Code encoder and rendering library for U++",
-      "repository": "https://github.com/ismail-yilmaz/QrCodetools.git",
+      "repository": "https://github.com/ismail-yilmaz/QrCodeTools.git",
       "status": "stable",
       "category": "graphics",
       "readme": "https://raw.githubusercontent.com/ismail-yilmaz/QrCodeTools/master/README.md"
+    },
+    {
+      "name": "BarcodeTools",
+      "packages": [
+        "Barcode",
+        "BarcodeDraw"
+      ],
+      "description": "A modular, standards-compliant linear barcode encoder and rendering library for U++",
+      "repository": "https://github.com/ismail-yilmaz/BarcodeTools.git",
+      "status": "stable",
+      "category": "graphics",
+      "readme": "https://raw.githubusercontent.com/ismail-yilmaz/BarcodeTools/main/README.md"
     },
     {
       "name": "YAML",

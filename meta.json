@@ -10,7 +10,7 @@
     },
     {
       "name": "BEMRosetta",
-      "stars": 124
+      "stars": 125
     },
     {
       "name": "BatchManager",
@@ -18,7 +18,7 @@
     },
     {
       "name": "MoorDyn",
-      "stars": 1
+      "stars": 2
     },
     {
       "name": "URR",
@@ -102,11 +102,11 @@
     },
     {
       "name": "TerminalCtrl",
-      "stars": 28
+      "stars": 27
     },
     {
       "name": "Bobcat",
-      "stars": 188
+      "stars": 189
     },
     {
       "name": "SurfaceCtrl",
@@ -243,6 +243,14 @@
     {
       "name": "SculptorTools",
       "stars": 1
+    },
+    {
+      "name": "QrCodeTools",
+      "stars": 0
+    },
+    {
+      "name": "BarcodeTools",
+      "stars": 0
     },
     {
       "name": "YAML",
